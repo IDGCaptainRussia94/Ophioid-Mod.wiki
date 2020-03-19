@@ -28,6 +28,7 @@ A cocoon will rise and attempt to fly off the world, while you are giving chase 
 
 The Fly moves fast, and will charge the player while cycling through different attacks including lasers, when it reaches health milestones it summons fly minions to help it.
 When defeated, it will drop a large amount of souls of all kinds (including souls of flight), pillar fragments, and a pet item (100% of the time)
+This rematch is intended to, just like the former, reduce grinding, we all hate the pillar event right? Well now that's one less thing you have to do.
 
 Have fun, and prepare for a fight!
 
