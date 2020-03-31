@@ -32,6 +32,9 @@ This rematch is intended to, just like the former, reduce grinding, we all hate 
 
 Have fun, and prepare for a fight!
 
+Some videos:
+[AP STP](https://www.youtube.com/watch?v=yYNNB4WgCGY)
+[Game Raiders (outdated)](https://www.youtube.com/watch?v=4sN3gTybHOM)
 
 Credits:
 The coding was done by IDGCaptainRussia. (me)
