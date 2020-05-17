@@ -2,6 +2,7 @@ Hello, and thank you for downloading Ophioid-Mod!
 If you are looking for the github/source code, click the previous directory above or go here: https://github.com/IDGCaptainRussia94/Ophioid-Mod
 And Forum Page/Former Home page https://forums.terraria.org/index.php?threads/the-ophioid-mod.73083/ (WARNING, VERY OUTDATED! But has some images of the boss fights)
 If you wish to leave feedback, you can still do so there as I am very active on the forums, but the main page is very dated which is why my mod links over here now.
+Furthermore, you can find my discord here! https://discord.gg/aGy34Xw
 
 Direct Download links:
 http://javid.ddns.net/tModLoader/download.php?Down=mods/Idglibrary.tmod
